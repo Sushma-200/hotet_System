@@ -1,0 +1,45 @@
+body {
+font-family: Arial;
+margin: 0;
+background: #f4f4f4;
+}
+
+.navbar {
+background: #333;
+color: white;
+padding: 15px;
+}
+
+.navbar a {
+color: white;
+margin-right: 15px;
+text-decoration: none;
+}
+
+.container {
+padding: 20px;
+}
+
+form input, form select {
+padding: 8px;
+margin: 5px;
+}
+
+button {
+padding: 8px 15px;
+background: #28a745;
+color: white;
+border: none;
+}
+
+table {
+width: 100%;
+background: white;
+margin-top: 20px;
+border-collapse: collapse;
+}
+
+table, th, td {
+border: 1px solid #ccc;
+padding: 10px;
+}
